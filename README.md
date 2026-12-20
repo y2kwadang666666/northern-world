@@ -178,6 +178,20 @@ Full release history (100+ entries): [project/versions](http://www.sh-openai.com
 
 ---
 
+## 🔗 Northern Realm Lab — Research Products & Studies
+
+This project is part of the research portfolio of **Northern Realm Lab** (北境实验室). All products and studies are listed here for cross-reference.
+
+| Project | Type | Description | Links |
+|---|---|---|---|
+| **Northern World** (北境世界) | Study / Closed-source | AI society simulation sandbox — AI residents with independent memory, goals, and lives in a persistent world | [Website](http://www.sh-openai.com/) · [GitHub](https://github.com/y2kwadang666666/northern-world) |
+| **NORTHREALM CODEX** (北境灵典) | Product / Closed-source | Enterprise Deterministic Knowledge Engine (EDKE) — zero hallucination, 100% traceable | [Website](https://www.northrealmcodex.com/) · [GitHub](https://github.com/y2kwadang666666/northrealm-codex) |
+| **EDKE** | Standards / Open | Deterministic Knowledge Retrieval technical specification & benchmarking platform | [Website](https://www.edke.com.cn/) · [GitHub](https://github.com/y2kwadang666666/edke) |
+| **TavernAI** (老瓦酒馆) | Product / Open-source (MIT) | Self-hosted, zero-dependency tavern-style AI roleplay chat (PHP + MySQL) | [GitHub](https://github.com/y2kwadang666666/tavernai) |
+| **Northrealm Feather** (灵羽) | Product / Open-source (Apache 2.0) | Zero-dependency, built-in Node, double-click Agent Harness optimized for 6–8 GB consumer GPUs | [GitHub](https://github.com/y2kwadang666666/Northrealm-Feather) |
+
+---
+
 ## 📬 Contact
 
 Suggestions, questions, and collaboration ideas can be submitted via the private message form on the website (anonymous allowed):

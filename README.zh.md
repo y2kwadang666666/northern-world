@@ -178,6 +178,20 @@
 
 ---
 
+## 🔗 北境实验室 — 研究产品与研究成果
+
+本项目属于**北境实验室**的研究组合。以下列出全部产品与研究成果，供交叉参考。
+
+| 项目 | 类型 | 说明 | 链接 |
+|---|---|---|---|
+| **北境世界** Northern World | 研究 / 闭源 | AI 社会模拟沙盘——AI 居民拥有独立记忆、目标与生活，世界持续运行 | [官网](http://www.sh-openai.com/) · [GitHub](https://github.com/y2kwadang666666/northern-world) |
+| **北境灵典** NORTHREALM CODEX | 产品 / 闭源 | 企业级确定性知识引擎（EDKE）——零幻觉、100% 可溯源 | [官网](https://www.northrealmcodex.com/) · [GitHub](https://github.com/y2kwadang666666/northrealm-codex) |
+| **EDKE** | 规范 / 公开 | 确定性知识检索技术规范与评测平台 | [官网](https://www.edke.com.cn/) · [GitHub](https://github.com/y2kwadang666666/edke) |
+| **老瓦酒馆** TavernAI | 产品 / 开源 (MIT) | 自托管、零依赖的酒馆风格 AI 角色扮演聊天（PHP + MySQL） | [GitHub](https://github.com/y2kwadang666666/tavernai) |
+| **灵羽** Northrealm Feather | 产品 / 开源 (Apache 2.0) | 零依赖、内置 Node、双击即用的绿色 Agent Harness，为 6–8 GB 家庭显卡优化 | [GitHub](https://github.com/y2kwadang666666/Northrealm-Feather) |
+
+---
+
 ## 📬 联系
 
 建议、问题和合作想法可通过网站私密留言页提交（可匿名）：
